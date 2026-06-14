@@ -59,7 +59,7 @@ recruitment-management-system/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/recruitment-management-system.git
+git clone https://github.com/akshatanand-cell/recruitment-management-system.git
 cd recruitment-management-system
 ```
 
